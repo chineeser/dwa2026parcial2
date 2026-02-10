@@ -10,7 +10,7 @@
 Sistema web desarrollado en PHP con MySQL para la gestión de notas operatorias médicas. Permite registrar, visualizar, editar y eliminar información de procedimientos quirúrgicos de manera estructurada y dinámica.
 
 **Proyecto desarrollado para:**  
-Universidad de Guayaquil - Ingeniería en Sistemas  
+Universidad de Guayaquil - Carrera de Ingeniería en Sistemas Computacionales
 Desarrollo de Aplicaciones Web - Segundo Parcial 2026
 
 ## 🚀 Características
@@ -71,7 +71,7 @@ dwa2026parcial2/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/dwa2026parcial2.git
+git clone https://github.com/chineeser/dwa2026parcial2.git
 cd dwa2026parcial2
 ```
 
@@ -85,7 +85,7 @@ mysql -u root -p < database/database.sql
 
 O importar desde phpMyAdmin:
 1. Abrir phpMyAdmin
-2. Crear nueva base de datos: `registro_operatorio`
+2. Crear nueva base de datos: `ug_2026parcial2_registro_operatorio`
 3. Importar archivo: `database/database.sql`
 
 ### 3. Configurar la conexión
@@ -96,7 +96,7 @@ Editar el archivo `app/config/configuracion.php`:
 define('DB_HOST', 'localhost');     // Servidor de base de datos
 define('DB_USER', 'root');          // Usuario de MySQL
 define('DB_PASS', '');              // Contraseña de MySQL
-define('DB_NAME', 'registro_operatorio'); // Nombre de la BD
+define('DB_NAME', 'ug_2026parcial2_registro_operatorio'); // Nombre de la BD
 ```
 
 ### 4. Configurar el servidor web
@@ -202,10 +202,12 @@ Acceder desde: `http://localhost:8000/`
 
 ## 👨‍💻 Autor
 
-**Estudiante**  
+Luis Alberto Sánchez Herrera  
 Universidad de Guayaquil  
 Facultad de Ciencias Matemáticas y Físicas  
 Carrera de Ingeniería en Sistemas Computacionales
+Malla de Actualización Curricular
+Proyecto de Segundo Parcial
 
 ## 📄 Licencia
 
